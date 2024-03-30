@@ -1,5 +1,5 @@
 # Table of Contents
-**Author: Seth Groves**
+**Author:** Seth Groves
 - [Home/Landing Page](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Landing)
 - [References](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/References)
 - [Glossary & Definitions](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Glossary)
