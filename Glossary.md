@@ -1,5 +1,5 @@
 # Glossary & Definitions
-**Author:**  Seth Groves 
+**Author:**  Seth Groves   
 This is a list of terms and definitions used in this project:
 
 - **Data Preprocessing**: Also known as Data Sanitation, is cleaning and formatting of data to make it suitable for analysis.
