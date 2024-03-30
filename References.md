@@ -1,5 +1,5 @@
 # References
-**Authors: Seth Groves**
+**Authors:** Seth Groves
 
 Here's a list of references used in the development of this project:
 
