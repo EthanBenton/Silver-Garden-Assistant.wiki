@@ -14,5 +14,3 @@ Welcome to PRIA! This is a gardening tool that helps provide gardeners with the 
 - Production of models and graphs for visualization
 - Schedule creation based on data analysis
 - Web-based user interface
-
-[Link to the Table of Contents page](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
