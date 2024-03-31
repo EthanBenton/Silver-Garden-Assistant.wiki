@@ -2,7 +2,7 @@
 **Authors:** Jonah Peterson, 
 ## Overview
 
-This component of the project utilizes simulated data in a manner for 
+This component of the project is involved in processing the simulated data from the JSON file produced in Data Simulation.
 
 ##
 
