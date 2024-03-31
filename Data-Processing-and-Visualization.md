@@ -1,5 +1,5 @@
 # Data Processing and Visualization
-**Authors: ** Jonah Peterson, 
+**Authors:** Jonah Peterson, 
 ## 
 
 
