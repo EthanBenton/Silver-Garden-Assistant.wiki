@@ -22,7 +22,7 @@ This component of the project is involved in processing the simulated data from 
 3. When asked, input the name or path to the .json file to be graphed.
 4. When asked, input the graph title.
 - This will be used for the file name.
-4. Your completed graph will be displayed on-screen, as well as saved in the same directory as a .json file based on your inputted graph title.
+5. Your completed graph will be displayed on-screen, as well as saved in the same directory as a .json file based on your inputted graph title.
 
 ## Additional Notes:
 
