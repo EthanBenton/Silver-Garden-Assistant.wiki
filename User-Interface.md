@@ -1,13 +1,13 @@
 # Interface
 **Authors:** Jonah Peterson,
 
-**General Layout & Navigation:**
+## **General Layout & Navigation:**
 
 
-**Interaction:**
+## **Interaction:**
 
 
-**Interacting With Interface Graphs:**
+## **Interacting With Interface Graphs:**
 ![image](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/122562909/f5bee2ce-a465-4b5e-a386-d382d5fd93a5)
 - The graphs within the web interface are implemented utilizing plotly
 - Moving the mouse over a single data point within the graph will provide detailed information about it.
