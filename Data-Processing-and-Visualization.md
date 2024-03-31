@@ -14,7 +14,7 @@ This component of the project is involved in processing the simulated data from 
 
 - When generating a graph utilizing a JSON file:
 1. Place the input file within the same directory as graphing_tool.py.
-- This directory is "Silver-Garden-Assistant/data_processing_visualization/src"
+- This directory is "Silver-Garden-Assistant/data_processing_visualization/src".
 - This file should end in a .json format and contain at least three rows of valid data.
 - Any output from Data Simulation or Data Processing steps is valid.
 2. Utilizing the command line interface, input "python graphing_tool.py"
