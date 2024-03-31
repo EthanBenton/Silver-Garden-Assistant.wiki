@@ -8,6 +8,6 @@
   - [Data Processing and Visualization](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Data-Processing-and-Visualization)
   - [Decision Making in Regression Model](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Decision-Making-in-Regression-Model)
 - Interface Pages
-  - [User Interface](#user-interface)
+  - [User Interface](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/User-Interface)
 - Task Pages
   - [Schedule Creation](#schedule-creation)

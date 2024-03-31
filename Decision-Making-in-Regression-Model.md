@@ -10,3 +10,4 @@ This part centers on the process of making decisions to create and improve regre
 5. Use metrics like mean squared error (MSE), R-squared, or others to assess performance.
 6. Evaluate models performance to choose the performing option.
 
+[Link back to the Table of Contents](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
