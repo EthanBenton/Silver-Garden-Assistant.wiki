@@ -12,6 +12,7 @@ This component of the project is involved in processing the simulated data from 
 
 ## Generating a Graph from JSON Output
 
+- This process may be simplified in the future.
 - When generating a graph utilizing a JSON file:
 1. Place the input file within the same directory as graphing_tool.py.
 - This directory is "Silver-Garden-Assistant/data_processing_visualization/src".
