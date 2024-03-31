@@ -19,4 +19,8 @@ This component of the project is involved in processing the simulated data from 
 - This file should end in a .json format and contain at least three rows of valid data.
 - Any output from Data Simulation or Data Processing steps is valid.
 2. Utilizing the command line interface, input "python graphing_tool.py"
-3. Your completed graph will be displayed on-screen, as well as saved in the same directory as a .json file.
+3. When asked, input the name or path to the .json file to be graphed.
+4. Your completed graph will be displayed on-screen, as well as saved in the same directory as a .json file.
+
+## Additional Notes:
+
