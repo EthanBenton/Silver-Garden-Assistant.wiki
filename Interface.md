@@ -1,9 +1,9 @@
 **Authors:** Jonah Peterson 
 
-**General Layout & Navigation**
+**General Layout & Navigation:**
 
 
-**Interaction**
+**Interaction:**
 
 
 **Interacting With Interface Graphs:**
