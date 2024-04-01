@@ -1,5 +1,5 @@
 # Interface
-**Authors:** Jonah Peterson,
+**Authors:** Jonah Peterson, Ethan Benton
 
 ## 
 
@@ -15,4 +15,6 @@
 - Clicking and dragging on the graph will zoom in on the selected section of the graph.
    -- Double clicking will revert this zoom back to the default state.
 
-## Additional Notes:
+## Design:
+- The app that is locally run is made to be able to make information easily digestible
+- The app will allow the user to track their garden
