@@ -32,6 +32,7 @@ This component of the project is involved in processing the simulated data from 
 3. The file will execute and produce a file named "datasort.html".
 4. Right click the file and click on "Reveal in File Explorer".
 5. After finding the file in File Explorer, right click the file and click "Open", the processed data will be displayed in your web browser.
+![processedData](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/113564123/f1fe31d8-1fbf-4484-b575-414f37c181cb)
 
 ## Additional Notes:
 
