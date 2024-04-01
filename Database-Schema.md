@@ -3,8 +3,12 @@
 
 ## Overview
 
-blah
+sql
 
 ## Steps
 
-blah
+1. do it
+
+## Additional Notes
+
+just prototype :p 
