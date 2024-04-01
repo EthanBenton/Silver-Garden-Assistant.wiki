@@ -1,5 +1,5 @@
 # Data Processing and Visualization
-**Authors:** Jonah Peterson, 
+**Authors:** Jonah Peterson, Joshua Miller
 ## Overview
 
 This component of the project is involved in processing the simulated data from the JSON file produced in Data Simulation.
@@ -23,6 +23,15 @@ This component of the project is involved in processing the simulated data from 
 4. When asked, input the graph title.
 - This will be used for the file name.
 5. Your completed graph will be displayed on-screen, as well as saved in the same directory as a .json file based on your inputted graph title.
+
+## Generating processed data from JSON file
+
+- Note: this process may be simplified in the future as it is still a work in progress.
+1. Place the input JSON file inside of the same directory as htmlData.py.
+2. Run htmlData.py by simply clicking the run button.
+3. The file will execute and produce a file named "datasort.html".
+4. Right click the file and click on "Reveal in File Explorer".
+5. After finding the file in File Explorer, right click the file and click "Open", the processed data will be displayed in your web browser.
 
 ## Additional Notes:
 
