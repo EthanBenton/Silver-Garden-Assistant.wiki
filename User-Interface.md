@@ -20,6 +20,6 @@
 - The app will allow the user to track their garden.
 - The app aims to be interactive and user-friendly.
 - The app will be able to show the user moisture levels and sunlight levels.
-- The app will be able to inform the user if the moister levels are low and to add water.
+- The app will be able to inform the user if the moisture levels are low and to add water.
 
 [Link back to the Table of Contents](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
