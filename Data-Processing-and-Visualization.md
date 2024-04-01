@@ -33,7 +33,7 @@ This component of the project is involved in processing the simulated data from 
 4. Right click the file and click on "Reveal in File Explorer".
 5. After finding the file in File Explorer, right click the file and click "Open", the processed data will be displayed in your web browser.
 ![processedData](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/113564123/f1fe31d8-1fbf-4484-b575-414f37c181cb)
-
+- The output should look like this.
 ## Additional Notes:
 
 [Link back to the Table of Contents](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
