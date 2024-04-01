@@ -1,12 +1,6 @@
 # Interface
 **Authors:** Jonah Peterson, Ethan Benton
 
-## 
-
-
-## 
-
-
 ## **Interacting With Graphs:**
 
 ![image](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/122562909/f5bee2ce-a465-4b5e-a386-d382d5fd93a5)
