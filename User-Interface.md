@@ -18,3 +18,5 @@
 ## Design:
 - The app that is locally run is made to be able to make information easily digestible
 - The app will allow the user to track their garden
+
+[Link back to the Table of Contents](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
