@@ -4,12 +4,6 @@
 
 This component of the project is involved in processing the simulated data from the JSON file produced in Data Simulation.
 
-##
-
-
-##
-
-
 ## Generating a Graph from JSON Output
 
 - Note: this process may be simplified in the future.
