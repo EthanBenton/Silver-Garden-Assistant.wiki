@@ -10,4 +10,7 @@ This part centers on the process of making decisions to create and improve regre
 5. Use metrics like mean squared error (MSE), R-squared, or others to assess performance.
 6. Evaluate models performance to choose the performing option.
 
+![Temperature vs humidity Regression Model ](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/16813b58-2d4e-4fd7-bdda-e9571f15d320)
+
+
 [Link back to the Table of Contents](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
