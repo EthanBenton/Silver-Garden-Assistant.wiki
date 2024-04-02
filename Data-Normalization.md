@@ -5,6 +5,6 @@ Data being pulled from the database will be normalized to help enhance and impro
 1. Import the necessary libraries such as pandas for data manipulation and sklearn.preprocessing for normalization techniques. 
 2. Load the dataset into the DataFrame. 
 3. Examine the data to understand the structure, features, and distributions. 
-4. Data cleaning on handling missing data using techniques such as imputation or removal. 
+4. Data cleaning on handling missing data.
 5. Integrating multiple datasets into a single dataset to ensure consistency and compatibility. 
-6. Scaling the numerical features to a consistent range using techniques such as Min-Max scaling.  
+6. Scaling the numerical features to a consistent range using techniques such as Min-Max scaling.
