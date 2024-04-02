@@ -2,7 +2,7 @@
 **Authors:** Jonah Peterson, Joshua Miller
 ## Overview
 
-This component of the project is involved in processing the simulated data from the JSON file produced in Data Simulation.
+This component of the project is involved in processing the simulated data from the JSON file produced in Data Simulation. The data is then displayed as a graph and is also generated to sorted data that is sent to an html file.
 
 ## Generating a Graph from JSON Output
 
