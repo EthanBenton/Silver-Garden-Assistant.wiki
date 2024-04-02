@@ -1,3 +1,5 @@
+## Author:
+Aamr Ibrahim
 ## Overview:
 This part centers on the process of making decisions to create and improve regression models using collected and simulated data. It describes how to choose models assess their effectiveness and decide on actions following the analysis.
 
