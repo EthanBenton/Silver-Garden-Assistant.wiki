@@ -5,6 +5,7 @@
 - The app is locally run and is made to be able to make information easily digestible.
 - The app will allow the user to track their garden.
 - The app aims to be interactive and user-friendly.
+
 - The app will be able to show the user moisture levels and sunlight levels.
 - The app will be able to inform the user if the moisture levels are low and to add water.
 
