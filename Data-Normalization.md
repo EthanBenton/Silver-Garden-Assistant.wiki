@@ -8,3 +8,5 @@ Data being pulled from the database will be normalized to help enhance and impro
 4. Data cleaning on handling missing data.
 5. Integrating multiple datasets into a single dataset to ensure consistency and compatibility. 
 6. Scaling the numerical features to a consistent range using techniques such as Min-Max scaling.
+## Additional Notes:
+#[Link back to the Table of Contents](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
