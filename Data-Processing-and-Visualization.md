@@ -13,7 +13,7 @@ This component of the project is involved in processing the simulated data from 
 3. When asked, input the name or path to the .json file to be graphed.
 4. When asked, input the graph title.
 - This will be used for the file name.
-5. Your completed graph will be displayed on-screen, as well as saved in the directory "user_interface/src/frontend/src"
+5. Your completed graph will be displayed on-screen, as well as saved in the directory "user_interface/src/frontend/src/graphs" for further display on the PRIA web application.
 
 ## Generating processed data from JSON file
 
