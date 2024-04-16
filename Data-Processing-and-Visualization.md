@@ -11,8 +11,7 @@ This component of the project is involved in processing the simulated data from 
 1. Make sure your current directory is "Silver-Garden-Assistant"
 2. Utilizing the command line interface, input "python data_processing_visualization/src/graphing_tool.py"
 3. When asked, input the name or path to the .json file to be graphed.
-4. When asked, input the graph title.
-- This will be used for the file name.
+- The json file name will be used for the graph name.
 5. Your completed graph will be displayed on-screen, as well as saved in the directory "user_interface/src/frontend/src/graphs" for further display on the PRIA web application.
 
 ## Generating processed data from JSON file
