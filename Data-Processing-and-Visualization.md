@@ -14,6 +14,9 @@ This component of the project is involved in processing the simulated data from 
 - The json file name will be used for the graph name.
 5. Your completed graph will be displayed on-screen, as well as saved in the directory "user_interface/src/frontend/src/graphs" for further display on the PRIA web application.
 
+- If you are utilizing the data generation tool on the PRIA site:
+ - This function has been tied to a singular button for the raw generated data.
+
 ## Generating processed data from JSON file
 
 - Note: this process may be simplified in the future as it is still a work in progress.
