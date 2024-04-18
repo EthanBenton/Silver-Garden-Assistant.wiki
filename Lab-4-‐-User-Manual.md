@@ -1,7 +1,7 @@
 # Landing/Home Page 
 **Author:**  Ethan Benton
 
-## Brief overview
+## Purpose
 On this page, you will see the navigation bar 4 clickable boxes, and a download database button.
 
 ![HomePageLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/d02199e4-2e5a-4d70-b176-30d5afc97cdf)
@@ -13,8 +13,9 @@ Each of the graphs is a clickable box and a route to a specific .js file which i
 # Settings Page
 **Author:**  Ethan Benton
 
-## Brief overview
+## Purpose
 This page is made for the sole function of switching between dark and light mode
+
 ![SettingsLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/448f7aa0-5583-4f29-9ed5-d616134bde6c)
 ![SettingsDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/df210812-690e-4771-9a0e-4ae819d5dd05)
 
@@ -24,11 +25,23 @@ This page wraps all pages with a theme keeping track of the theme. Index.css is 
 # About Page 
 **Author:**  Ethan Benton
 
-## Brief overview
+## Purpose
 The purpose of the about page is to inform the user about what PRIA is and also how data flows through the app using the MFCD image.
 
 ![AboutLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/bc8ac503-1a7e-4a0c-bd45-6d0ca14c1c85)
 ![AboutDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/9858de14-709f-4ab4-ae81-8e39d26f00b5)
+
+## In depth functionality
+The text is meant to inform a user about PRIA and how the app works. The images are static and the slides are embedded.
+
+# ChooseYourPlant Page 
+**Author:**  Ethan Benton
+
+## Purpose
+The purpose of the about page is to inform the user about what PRIA is and also how data flows through the app using the MFCD image.
+
+![ChooseYourPlantLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/1aeb8a4d-967a-4a18-8020-ff7d75010504)
+![ChooseYourPlantDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/e95170cd-4c60-47a8-958a-0373bf66d625)
 
 ## In depth functionality
 The text is meant to inform a user about PRIA and how the app works. The images are static and the slides are embedded.
