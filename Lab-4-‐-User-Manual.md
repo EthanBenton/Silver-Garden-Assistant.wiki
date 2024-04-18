@@ -7,8 +7,18 @@ On this page, you will see the navigation bar 4 clickable boxes, and a download 
 ![HomePageLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/d02199e4-2e5a-4d70-b176-30d5afc97cdf)
 ![HomePageDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/756947c7-2f17-403c-a4be-5218d94cfc70)
 
-## In depth functionality
-### ![graphing_Tool.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/107955f6-984f-4517-91b7-c31da6da6809)
+### In depth functionality
+![graphing_tool.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/107955f6-984f-4517-91b7-c31da6da6809)
+
+### In depth functionality
+![htmlData](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/793f28ce-9080-40a8-97b0-1e4bc571257d)
+
+### In depth functionality
+![WateringSchedule.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/ac3f6b73-95c8-4d70-a342-5a22d2b95cbd)
+
+### In depth functionality
+
+last pic here
 
 Each of the graphs is a clickable box and a route to a specific .js file which is hardcoded to host a specific file. Thanks to React updating by itself this file can be changed and updated on the fly. When we generate new data and a new graph they are updated on the website based on the new data. At the top, you will see a navigation bar that wraps the routes with the words being routes to other .js files used to navigate the website.
 
