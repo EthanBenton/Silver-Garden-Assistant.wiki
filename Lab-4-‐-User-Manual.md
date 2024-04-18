@@ -52,7 +52,7 @@ The purpose of the about page is to inform the user about what PRIA is and also 
 The purpose of the Choose Your Plant page is to track your garden you can add or remove whatever you want but only a select number of plants have a picture and description with them. If you click on the plants with pictures you will receive a description. The plants will save after you close the app.
 
 ![ChooseYourPlantLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/1aeb8a4d-967a-4a18-8020-ff7d75010504)
-![ChooseYourPlantDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/e95170cd-4c60-47a8-958a-0373bf66d625)
+![ChooseYourPlantDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/16685dd1-5728-4bfc-9536-38cb6e33a37b)
 
 # Simulation Page 
 **Author:**  Ethan Benton
