@@ -20,3 +20,15 @@ This page is made for the sole function of switching between dark and light mode
 
 ## In depth functionality
 This page wraps all pages with a theme keeping track of the theme. Index.css is then called depending on the theme selected changing accordingly.
+
+# About Page 
+**Author:**  Ethan Benton
+
+## Brief overview
+The purpose of the about page is to inform the user about what PRIA is and also how data flows through the app using the MFCD image.
+
+![AboutLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/bc8ac503-1a7e-4a0c-bd45-6d0ca14c1c85)
+![AboutDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/9858de14-709f-4ab4-ae81-8e39d26f00b5)
+
+## In depth functionality
+The text is meant to inform a user about PRIA and how the app works. The images are static and the slides are embedded.
