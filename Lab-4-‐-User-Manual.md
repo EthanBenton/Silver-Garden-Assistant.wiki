@@ -45,3 +45,18 @@ The purpose of the about page is to inform the user about what PRIA is and also 
 
 ## In depth functionality
 The text is meant to inform a user about PRIA and how the app works. The images are static and the slides are embedded.
+
+# Simulation Page 
+**Author:**  Ethan Benton
+
+## Purpose
+The purpose of the about page is to inform the user about what PRIA is and also how data flows through the app using the MFCD image.
+
+![SimulationDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/2e05d727-7454-4e41-b41a-8e44a9a96369)
+![SimulationDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/e7b8ecd5-195c-4ac1-8361-64a00205c00c)
+
+## In depth functionality
+The text is meant to inform a user about PRIA and how the app works. The images are static and the slides are embedded.
+
+
+
