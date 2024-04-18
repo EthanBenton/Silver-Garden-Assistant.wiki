@@ -2,28 +2,28 @@
 **Author:**  Ethan Benton
 
 ## Purpose
-On this page, you will see the navigation bar 4 clickable boxes, and a download database button. Each of the graphs is a clickable box that takes you to a different graph. Thanks to React updating by itself this file can be changed and updated on the fly. When we generate new data and a new graph they are updated on the website based on the new data. At the top, you will see a navigation bar that wraps used to navigate the website.
+On this page, you will see the navigation bar 4 clickable boxes, and a download database button. Each of the graphs is a clickable box that takes you to a different graph. Thanks to React updating by itself this file can be changed and updated on the fly. When we generate new data and a new graph they are updated on the website based on the new data. At the top, you will see a navigation bar that wraps used to navigate the website. The slides are there to if a more in-depth look is wanted at the project and who made it.
 
 ![HomePageLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/d02199e4-2e5a-4d70-b176-30d5afc97cdf)
 ![HomePageDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/756947c7-2f17-403c-a4be-5218d94cfc70)
 
-### In depth functionality
+### Purpose
 DESCRIBE YOUR GRPAH HERE
 ![graphing_toolLight.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/107955f6-984f-4517-91b7-c31da6da6809)
 ![graphing_toolDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/280c2f9d-1b8f-451f-be02-2065d32730dc)
 
-### In depth functionality
+### Purpose
 DESCRIBE YOUR GRPAH HERE
 ![htmlDataLight.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/793f28ce-9080-40a8-97b0-1e4bc571257d)
 ![htmlDataDark.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/c4334d1e-5fca-4cb8-afce-8d263861d0f3)
 
 
-### In depth functionality
+### Purpose
 DESCRIBE YOUR GRPAH HERE
 ![WateringScheduleLight.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/ac3f6b73-95c8-4d70-a342-5a22d2b95cbd)
 ![WateringScheduleDark.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/0985d00b-7951-4651-a116-c2e550cbf4b7)
 
-### In depth functionality
+### Purpose
 DESCRIBE YOUR GRPAH HERE
 last pic here
 
@@ -40,7 +40,7 @@ This page is made for the sole function of switching between dark and light mode
 **Author:**  Ethan Benton
 
 ## Purpose
-The purpose of the about page is to inform the user about what PRIA is and also how data flows through the app using the MFCD image.
+The purpose of the About page is to inform the user about what PRIA is and also how data flows through the app using the MFCD image.
 
 ![AboutLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/bc8ac503-1a7e-4a0c-bd45-6d0ca14c1c85)
 ![AboutDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/9858de14-709f-4ab4-ae81-8e39d26f00b5)
