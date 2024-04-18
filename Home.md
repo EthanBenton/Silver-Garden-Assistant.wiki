@@ -4,7 +4,6 @@ Welcome to PRIA! This is a gardening tool that helps provide gardeners with the 
 
 ![PRIA](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/119746178/c2a597dc-6c71-439d-b4a8-169c0d52ffeb)
 
-
 ## Key Features
 
 - Data simulation for testing and training
