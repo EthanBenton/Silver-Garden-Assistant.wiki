@@ -58,10 +58,21 @@ The purpose of the Choose Your Plant page is to track your garden you can add or
 ![ChooseYourPlantDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/16685dd1-5728-4bfc-9536-38cb6e33a37b)
 
 # Simulation Page 
-**Author:**  Ethan Benton
+**Author:**  Ethan Benton, Seth Groves
 
 ## Purpose
-YOUR PURPOSE HERE
+The Simulation Page serves as hub to test varying parameters to your liking including but not limited to:
+1. Time Interval and Time Unit: Any non-negative, whole number that acts as a numerical modifier to the time unit ranging from a minute to a month
+2. Temperature Range: A slider from 0 to 50 degrees Celsius
+3. Humidity Range: A slider from 0% to 100% Humidity
+4. Polling Rate: The simulated rate which data is collected, in increments ranging from 10 seconds to 10 minutes
+5. Noise Mean: Any non-negative number that adjust the rate in which noise is introduced to the data
+6. Noise Standard Deviation: Any number that adjust how far or close the data is to the mean
+
+After all the parameters have been adjusted to your standard, press "Generate Data" which will then allow you to use the two following buttons:
+1. Download JSON File: Upon button press, your browser will download a JSON file with the specified parameters
+2. Generate Graph: Upon button press, a graph that represents the JSON file will open in a new tab, allowing visualization of the data
+
 
 ![SimulationDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/2e05d727-7454-4e41-b41a-8e44a9a96369)
 ![SimulationDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/e7b8ecd5-195c-4ac1-8361-64a00205c00c)
