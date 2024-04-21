@@ -21,7 +21,7 @@ This table is to display all of the data points gathered from the sensor. It is 
 
 ## Josh
 ### Purpose
-This table displays the watering schedule based on how many days of data has been collected.
+This table displays the watering schedule based on how many days of data has been collected. There are two tables, the watering schedule and the watering time. The watering schedule table provides which days should be used to water your plant while the time table tells users to either water during the morning or afternoon.
 ![WateringScheduleLight.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/ac3f6b73-95c8-4d70-a342-5a22d2b95cbd)
 ![WateringScheduleDark.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/0985d00b-7951-4651-a116-c2e550cbf4b7)
 
