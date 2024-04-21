@@ -15,13 +15,13 @@ DESCRIBE YOUR GRPAH HERE
 
 ## Josh
 ### Purpose
-DESCRIBE YOUR GRPAH HERE
+This table is to display all of the data points gathered from the sensor. It is separated into 3 categories; temperature, humidity, and all data points with timestamps. Both the temperature and humidity come with a total data point tally at the end of the table and are organized from lowest value to highest.
 ![htmlDataLight.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/793f28ce-9080-40a8-97b0-1e4bc571257d)
 ![htmlDataDark.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/c4334d1e-5fca-4cb8-afce-8d263861d0f3)
 
 ## Josh
 ### Purpose
-DESCRIBE YOUR GRPAH HERE
+This table displays the watering schedule based on how many days of data has been collected.
 ![WateringScheduleLight.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/ac3f6b73-95c8-4d70-a342-5a22d2b95cbd)
 ![WateringScheduleDark.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/0985d00b-7951-4651-a116-c2e550cbf4b7)
 
