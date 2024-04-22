@@ -25,8 +25,15 @@ Polynomial Regression (Degree 2 ) - Temperature to Humidity:
 Mean Absolute Error: 5.289848200490274
 Mean Squared Error: 37.62938237913592
 
-![Temp vs Humid ](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/30ad3a64-3dc4-4154-ac46-d17a4be24e15)
 
+
+![Temp vs Humidity](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/bb8a6b58-60bf-4be8-aac0-f5f38ec3b203)
+
+![Clustering](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/bf7cd381-b935-4954-9687-8a65934224ff)
+
+![RANSAC](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/1321269e-1775-4495-b6ee-df75063c1558)
+
+![Poly Regression](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/912981f0-8818-46c1-b626-c91a8ea0d68a)
 
 
 [Link back to the Table of Contents](https://github.com/EthanBenton/Silver-Garden-Assistant/wiki/Table-of-Contents)
