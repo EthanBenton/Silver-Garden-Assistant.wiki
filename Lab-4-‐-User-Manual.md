@@ -1,8 +1,8 @@
 # Landing/Home Page 
-**Author:**  Ethan Benton
+**Author:**  Ethan Benton, James Tieu
 
 ## Purpose
-On this page, you will see the navigation bar 4 clickable boxes, and a download database button. Each of the graphs is a clickable box that takes you to a different graph. Thanks to React updating by itself this file can be changed and updated on the fly. When we generate new data and a new graph they are updated on the website based on the new data. At the top, you will see a navigation bar that wraps used to navigate the website. The slides are there to if a more in-depth look is wanted at the project and who made it.
+On this page, you will see the navigation bar 4 clickable boxes, and a download database button. Each of the graphs is a clickable box that takes you to a different graph. Thanks to React updating by itself this file can be changed and updated on the fly. When we generate new data and a new graph they are updated on the website based on the new data. At the top, you will see a navigation bar that wraps used to navigate the website. The slides are there to if a more in-depth look is wanted at the project and who made it. There are text boxes at the bottom of the home page that shows updates and suggestions based off the data shown in the graphs, but is solely a visual addition in the prototype.
 
 ![HomePageLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/d02199e4-2e5a-4d70-b176-30d5afc97cdf)
 ![HomePageDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/756947c7-2f17-403c-a4be-5218d94cfc70)
