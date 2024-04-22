@@ -8,7 +8,7 @@ On this page, you will see the navigation bar 4 clickable boxes, and a download 
 ![HomePageDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/756947c7-2f17-403c-a4be-5218d94cfc70)
 
 # Downloading Database
-**Author:** James Tieu
+**Author:** James Tieu, Jonah Peterson
 
 ## Purpose
 Through this downloadable link, you will be able to download the data yourself to view on your own. Just clicking the link will download the database (.db) file to your computer. From there, you can use any database browser to view the database on your own machine.
@@ -16,9 +16,9 @@ Through this downloadable link, you will be able to download the data yourself t
 ![DBDownload](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/69412478/8ef2c20f-77fb-4b25-816c-a6ea17e3bd24)
 ![DBBrowser](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/69412478/fce99e0d-dbc8-4d64-8e75-9716485b5753)
 
-## Jonahs
+## Raw Data Graphs
 ### Purpose
-DESCRIBE YOUR GRPAH HERE
+The graphs generated with the PRIA website are both visible on the site itself and can be located in "user_interface/src/frontend/src/graphs" for use and display offsite. These graphs are generated alongside the sample data at the user's request, and display humidity, temperature, and both. The scale used in these graphs ranges from the minimum value to the maximum value recorded.
 ![graphing_toolLight.py](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/107955f6-984f-4517-91b7-c31da6da6809)
 ![graphing_toolDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/280c2f9d-1b8f-451f-be02-2065d32730dc)
 
