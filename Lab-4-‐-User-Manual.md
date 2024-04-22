@@ -27,8 +27,19 @@ This table displays the watering schedule based on how many days of data has bee
 
 ## Justin & Aamr
 ### Purpose
-DESCRIBE YOUR GRPAH HERE
-last pic here
+This page is made for graphing the regression model
+![RM Graphs](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/278c242b-daa1-4dec-a306-976da8ad587e)
+
+![RANSAC](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/5daeedb5-035a-44b0-a798-1e104a962564)
+
+![Ploy Regression](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/f444366d-c952-4197-b72d-3179f008bb89)
+![K-means clustering](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/112897120/d86544c7-828a-4f8d-a39a-155726f21d49)
+
+
+
+
+
+
 
 # Settings Page
 **Author:**  Ethan Benton
