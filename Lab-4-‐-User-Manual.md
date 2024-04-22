@@ -7,6 +7,15 @@ On this page, you will see the navigation bar 4 clickable boxes, and a download 
 ![HomePageLight](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/d02199e4-2e5a-4d70-b176-30d5afc97cdf)
 ![HomePageDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/756947c7-2f17-403c-a4be-5218d94cfc70)
 
+# Downloading Database
+**Author:** James Tieu
+
+## Purpose
+Through this downloadable link, you will be able to download the data yourself to view on your own. Just clicking the link will download the database (.db) file to your computer. From there, you can use any database browser to view the database on your own machine.
+
+![DBDownload](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/69412478/8ef2c20f-77fb-4b25-816c-a6ea17e3bd24)
+![DBBrowser](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/69412478/fce99e0d-dbc8-4d64-8e75-9716485b5753)
+
 ## Jonahs
 ### Purpose
 DESCRIBE YOUR GRPAH HERE
@@ -87,6 +96,4 @@ After all the parameters have been adjusted to your standard, press "Generate Da
 
 ![SimulationDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/2e05d727-7454-4e41-b41a-8e44a9a96369)
 ![SimulationDark](https://github.com/EthanBenton/Silver-Garden-Assistant/assets/134439715/e7b8ecd5-195c-4ac1-8361-64a00205c00c)
-
-
 
